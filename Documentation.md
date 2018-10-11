@@ -41,3 +41,29 @@ This is the opposite of `__lt__(self, other)`, returning true if this period is 
 Returns true if the two periods occurred at the same time.
 
 **Note:** This does *not* mean that the values are the same. Just that the periods occurred simultaneously.
+
+### `def __hash__(self)`
+
+Returns the timestamp's hash.
+
+### `def __str__(self)`
+
+This returns a string representation of the period. It will print the timestamp, then loop through the key value pairs and print those.
+
+#### Usage
+
+```python
+print(p1)
+# 2018-10-05 15:55:00
+#	ema: 0.20545701302950192
+
+stringRep = str(p1)
+```
+
+### `def __sub__(self, other)`
+
+This will subtract `other` period from this period, value by value.
+
+**Note:** The two types do *not* have to be the same. However, they do have to have identical values keys.
+
+#### Usage
